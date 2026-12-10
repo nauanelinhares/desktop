@@ -62,6 +62,9 @@
       pointer-events: none;
     }
 
+    #urlbar:not([breakout-extend]) .urlbar-input-box {
+      cursor: default;
+    }
   }
 
   &:not([zen-window-buttons-reversed]) #nav-bar {
